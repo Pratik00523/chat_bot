@@ -1,2 +1,2 @@
 # chat_bot
-This is the first chatbot i created during my ml journey 
+This is the first chatbot i created during my ML journey 
